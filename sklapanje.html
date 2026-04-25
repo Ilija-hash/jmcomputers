@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sklapanje računara – jmComputers</title>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-ambient"></div>
+<div class="bg-grid"></div>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="logo"><div class="logo-mark"><svg viewBox="0 0 40 40" fill="none"><defs><linearGradient id="lg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#2979ff"/><stop offset="100%" stop-color="#7c4dff"/></linearGradient></defs><path d="M20 3 L34 11 L34 29 L20 37 L6 29 L6 11 Z" fill="url(#lg)" opacity=".95"/><path d="M20 6.5 L31.5 12.75 L31.5 27.25 L20 33.5 L8.5 27.25 L8.5 12.75 Z" fill="none" stroke="rgba(255,255,255,.18)" stroke-width=".8"/><line x1="6" y1="16" x2="2" y2="16" stroke="rgba(0,200,255,.7)" stroke-width="1.2" stroke-linecap="round"/><line x1="6" y1="24" x2="2" y2="24" stroke="rgba(0,200,255,.7)" stroke-width="1.2" stroke-linecap="round"/><line x1="34" y1="16" x2="38" y2="16" stroke="rgba(0,200,255,.7)" stroke-width="1.2" stroke-linecap="round"/><line x1="34" y1="24" x2="38" y2="24" stroke="rgba(0,200,255,.7)" stroke-width="1.2" stroke-linecap="round"/><line x1="15" y1="14" x2="15" y2="23" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><line x1="15" y1="25.5" x2="13.2" y2="27" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><circle cx="15" cy="12.5" r="1" fill="#fff"/><line x1="18" y1="18" x2="18" y2="26" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><line x1="18" y1="18" x2="21.5" y2="21" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><line x1="25" y1="18" x2="25" y2="26" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><line x1="25" y1="18" x2="21.5" y2="21" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg></div><span class="logo-wordmark">jm<span>Computers</span></span></a>
+  <ul class="nav-links"><li><a href="index.html">Usluge</a></li><li><a href="#" data-open-contact>Kontakt</a></li></ul>
+  <div class="nav-actions">
+    <div class="nav-search-wrap"><input type="text" class="nav-search-input" id="searchInput" placeholder="Pretraži usluge…" autocomplete="off"><button class="nav-btn" id="searchBtn" aria-label="Pretraga"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button></div>
+    <button class="nav-cta" data-open-contact>Kontaktiraj nas</button>
+    <button class="nav-burger" id="burger" aria-label="Meni"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu"><a href="index.html">Usluge</a><a href="#" id="mobContact">Kontakt</a><button class="mob-cta" data-open-contact>Kontaktiraj nas</button></div>
+<div class="search-overlay" id="searchOverlay"><div class="search-results" id="searchResults"></div></div>
+
+<!-- HERO -->
+<div class="detail-hero">
+  <a href="index.html" class="back-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>Nazad na usluge</a>
+  <div class="detail-hero-inner">
+    <div>
+      <div class="detail-badge teal"><div class="badge-dot" style="background:var(--accent-teal2)"></div>Gaming · Posao · Kreativni radovi</div>
+      <h1>Računar sazidan <span class="grad-teal">tačno po vašoj meri</span></h1>
+      <p>Gotovi računari iz prodavnice retko pružaju pravu vrednost za novac. Mi sklapamo mašine prilagođene upravo vašim potrebama – bilo da igrate igrice, radite sa grafikom, ili vam treba tih kućni računar za svakodnevnu upotrebu.</p>
+      <div class="detail-cta-row">
+        <button class="btn-primary" data-open-contact style="background:linear-gradient(135deg,#00bfa5,#00c8ff);">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.16 6.16l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Dogovorimo konfiguraciju
+        </button>
+        <a href="index.html" class="btn-secondary">Sve usluge</a>
+      </div>
+    </div>
+    <div class="detail-hero-img">
+      <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?w=800&q=80" alt="Gaming računar RGB" loading="lazy">
+    </div>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats-row">
+  <div class="stat-card"><div class="stat-num grad-teal">80+</div><div class="stat-label">složenih računara</div></div>
+  <div class="stat-card"><div class="stat-num grad-teal">3 god.</div><div class="stat-label">iskustvo u hardveru</div></div>
+  <div class="stat-card"><div class="stat-num grad-teal">0</div><div class="stat-label">reklamacija na ugradnju</div></div>
+</div>
+
+<hr class="divider">
+
+<!-- FEATURES -->
+<div class="content-section">
+  <h2>Zašto birati <span class="grad-teal">računar po meri</span>?</h2>
+  <div class="feature-grid">
+    <div class="feature-card">
+      <div class="feature-card-icon" style="background:rgba(0,191,165,.1);border:1px solid rgba(0,191,165,.25);">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#00e5cc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      </div>
+      <h3>Maksimalne performanse za vaš budžet</h3>
+      <p>Svaki dinar ide tamo gde je najvažniji. Biramo komponente koje daju najboljie performanse za vašu namenu i budžet.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-card-icon" style="background:rgba(0,200,255,.1);border:1px solid rgba(0,200,255,.25);">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#00c8ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <h3>Garancija na ugradnju</h3>
+      <p>Svaki računar koji sklopimo testiramo pod opterećenjem pre isporuke. Dajemo garanciju na kvalitet ugradnje.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-card-icon" style="background:rgba(0,191,165,.1);border:1px solid rgba(0,191,165,.25);">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#00bfa5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+      </div>
+      <h3>Preporuka bez skrivenih troškova</h3>
+      <p>Dajemo iskrenu preporuku komponenti bez pritiska. Ne zarađujemo na skupljim delovima – zarađujemo na ugradnji.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-card-icon" style="background:rgba(41,121,255,.1);border:1px solid rgba(41,121,255,.25);">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#2979ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      </div>
+      <h3>Podrška i posle kupovine</h3>
+      <p>Dostupni smo i posle isporuke za pitanja, podešavanja i eventualni servis. Nismo firma koja nestane posle plaćanja.</p>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- PHOTOS + TEXT -->
+<div class="content-section">
+  <div class="two-col">
+    <div>
+      <h2>Od ideje do <span class="grad-teal">gotovog sistema</span></h2>
+      <p style="color:var(--text-secondary);line-height:1.75;margin-bottom:20px;">Bilo da dolazite sa jasnom listom delova ili samo sa pitanjem „šta mi treba za igranje Fortnite-a" – mi imamo odgovor. Pomažemo vam da razumete šta kupujete i zašto.</p>
+      <p style="color:var(--text-secondary);line-height:1.75;margin-bottom:20px;">Sklapamo sve tipove sistema: gaming rig sa RGB osvetljenjem i vodenim hlađenjem, tihe kućne računare za rad i surfovanje, profesionalne radne stanice za video montažu, 3D i programiranje.</p>
+      <div class="steps" style="margin-top:8px;">
+        <div class="step" style="padding:16px 0;">
+          <div class="step-num" style="color:#00bfa5;border-color:rgba(0,191,165,.4);font-size:13px;">✓</div>
+          <div class="step-body"><h3>Gaming računari</h3><p style="color:var(--text-secondary);font-size:13px;">High refresh, RTX karte, DDR5, NVMe – sve za glatko igranje.</p></div>
+        </div>
+        <div class="step" style="padding:16px 0;">
+          <div class="step-num" style="color:#00bfa5;border-color:rgba(0,191,165,.4);font-size:13px;">✓</div>
+          <div class="step-body"><h3>Radne stanice</h3><p style="color:var(--text-secondary);font-size:13px;">Rendering, video editing, CAD – maksimalna produktivnost.</p></div>
+        </div>
+        <div class="step" style="padding:16px 0;border:none;">
+          <div class="step-num" style="color:#00bfa5;border-color:rgba(0,191,165,.4);font-size:13px;">✓</div>
+          <div class="step-body"><h3>Kućni računari</h3><p style="color:var(--text-secondary);font-size:13px;">Tihi, efikasni i pouzdani računari za svakodnevnu upotrebu.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="photo-grid">
+      <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=600&q=80" alt="Računar u izgradnji">
+      <img src="https://images.unsplash.com/photo-1593640408182-31c228218e82?w=600&q=80" alt="Gaming setup">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80" alt="Komponente">
+      <img src="https://images.unsplash.com/photo-1612838320302-4b3b3996b9c1?w=600&q=80" alt="RGB case">
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- REVIEWS -->
+<div class="content-section">
+  <h2>Šta kažu naši <span class="grad-teal">klijenti</span>?</h2>
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"Janko mi je složio gaming PC u budžetu koji sam imao. Svaka komponenta ima smisla. Igram sve na Ultra i radi savršeno!"</p>
+      <div class="reviewer"><div class="reviewer-avatar" style="background:rgba(0,191,165,.15);color:#4dd9c8;">LM</div><div><div class="reviewer-name">Luka Milošević</div><div class="reviewer-since">Zemun · 2025</div></div></div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"Trebala mi je radna stanica za video montažu. Janko me je savetovao oko svake komponente i rezultat je fantastičan. Render je 3x brži!"</p>
+      <div class="reviewer"><div class="reviewer-avatar" style="background:rgba(41,121,255,.15);color:#6aa3ff;">NK</div><div><div class="reviewer-name">Nikola Kovačević</div><div class="reviewer-since">Beograd · 2025</div></div></div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"Super iskustvo od početka do kraja. Objasnio mi je zašto bira svaki deo, nije me terao da trošim više nego što treba. Preporučujem!"</p>
+      <div class="reviewer"><div class="reviewer-avatar" style="background:rgba(184,77,255,.15);color:#ce82ff;">IV</div><div><div class="reviewer-name">Ivana Vasić</div><div class="reviewer-since">Novi Beograd · 2026</div></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- CTA -->
+<div class="cta-banner" style="margin-bottom:72px;">
+  <div class="cta-banner-left">
+    <h2>Spremi ste za <span class="grad-teal">vaš novi računar</span>?</h2>
+    <p>Pišite nam ili pozovite – napravimo konfiguraciju zajedno. Nema obaveze, nema skrivenih troškova.</p>
+  </div>
+  <div class="cta-banner-right">
+    <button class="btn-primary" data-open-contact style="background:linear-gradient(135deg,#00bfa5,#00c8ff);font-size:15px;padding:14px 32px;">Kontaktirajte nas</button>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand"><a href="index.html" class="logo"><div class="logo-mark"><svg viewBox="0 0 40 40" fill="none"><defs><linearGradient id="lgf" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#2979ff"/><stop offset="100%" stop-color="#7c4dff"/></linearGradient></defs><path d="M20 3 L34 11 L34 29 L20 37 L6 29 L6 11 Z" fill="url(#lgf)" opacity=".9"/><line x1="6" y1="16" x2="2" y2="16" stroke="rgba(0,200,255,.65)" stroke-width="1.2" stroke-linecap="round"/><line x1="6" y1="24" x2="2" y2="24" stroke="rgba(0,200,255,.65)" stroke-width="1.2" stroke-linecap="round"/><line x1="34" y1="16" x2="38" y2="16" stroke="rgba(0,200,255,.65)" stroke-width="1.2" stroke-linecap="round"/><line x1="34" y1="24" x2="38" y2="24" stroke="rgba(0,200,255,.65)" stroke-width="1.2" stroke-linecap="round"/><line x1="15" y1="14" x2="15" y2="23" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><line x1="15" y1="25.5" x2="13.2" y2="27" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><circle cx="15" cy="12.5" r="1" fill="#fff"/><line x1="18" y1="18" x2="18" y2="26" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><line x1="18" y1="18" x2="21.5" y2="21" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><line x1="25" y1="18" x2="25" y2="26" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><line x1="25" y1="18" x2="21.5" y2="21" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg></div><span class="logo-wordmark">jm<span>Computers</span></span></a><p>Pouzdane IT usluge za privatne korisnike i mala preduzeća. Beograd i okolina.</p></div>
+    <div class="footer-col"><h4>Usluge</h4><ul><li><a href="os-instalacija.html">Instalacija OS-a</a></li><li><a href="sklapanje.html">Sklapanje računara</a></li><li><a href="web-razvoj.html">Izrada veb sajtova</a></li></ul></div>
+    <div class="footer-col"><h4>Kontakt</h4><ul><li><a href="tel:+38161136113">+381 61 1361136</a></li><li><a href="mailto:jankomilosavljeviccc@gmail.com">jankomilosavljeviccc@gmail.com</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 jmComputers. Sva prava zadržana.</p><p>Napravljeno u Beogradu · <a href="mailto:jankomilosavljeviccc@gmail.com">jankomilosavljeviccc@gmail.com</a></p></div>
+</footer>
+
+<!-- CONTACT MODAL -->
+<div class="modal-overlay" id="contactModal"><div class="modal-box"><button class="modal-close" id="closeContact"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button><div class="modal-badge"><div class="modal-badge-dot"></div>Dostupni smo</div><h2>Kontaktirajte nas</h2><p class="modal-sub">Janko je tu da odgovori na sva vaša pitanja.</p><a href="tel:+38161136113" class="contact-item"><div class="contact-icon phone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.16 6.16l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><div class="contact-label">Telefon – Janko</div><div class="contact-value">+381 61 1361136</div></div></a><a href="mailto:jankomilosavljeviccc@gmail.com" class="contact-item"><div class="contact-icon email"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div><div><div class="contact-label">Email</div><div class="contact-value">jankomilosavljeviccc@gmail.com</div></div></a></div></div>
+<script src="main.js"></script>
+</body>
+</html>
